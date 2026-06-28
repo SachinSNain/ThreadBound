@@ -1,0 +1,6 @@
+admin:admin123:0:0.00:0
+alice:pass1:1:20.00:0
+bob:pass2:1:0.00:0
+carol:pass3:2:0.00:0
+dave:pass4:2:0.00:0
+guest:guest:3:0.00:0

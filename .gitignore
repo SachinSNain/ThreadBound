@@ -1,0 +1,35 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled executables / binaries
+server
+client
+monitor
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Build directories
+build/
+bin/
+
+# Log files
+logs/*.log
+
+# Data files (runtime generated)
+data/*.dat
+data/*.bin
+
+# Editor / IDE directories
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
